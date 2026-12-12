@@ -16,10 +16,6 @@ This project bridges that gap. It is a custom-built, web-based visual editor des
 
 The tool is officially named **SparkER**, a nod to Entity-Relationship modelling, and to the idea that a single course can spark something that outlasts the semester. The name was suggested by Professor Derrick Neufeld of Ivey Business School.
 
-> During development, the project carried the codename **CD_002fa7**, inspired by International Klein Blue (#002FA7), also the iconic cover color of David Tao’s self-titled debut album (1997). As this represents my first independent project, the choice of color serves both as a personal milestone and a tribute to the artistry of David Tao.
-
-> 项目名称源自国际克莱因蓝 (#002FA7)。它也是音乐人陶喆 (David Tao) 首张个人专辑《陶喆》(1997) 的封面颜色。这同样是我首次尝试独立完成这样的项目，使用此颜色谨作纪念和表示对陶喆音乐创作的喜爱。
-
 ---
 
 ## Privacy & Data Security
@@ -264,3 +260,12 @@ Sub-entity creation and exclusive arc creation are available in the experimental
 ## Design Document
 
 The full design rationale, data schema, component architecture, and phase-by-phase task breakdown are in [`DESIGN.md`](./DESIGN.md).
+
+---
+
+## Feedback & Support
+
+SparkER is free, open-source, and built to help students and practitioners model ER diagrams cleanly in Barker’s Notation.
+
+- **Feedback & Suggestions:** If you run into a bug, have a feature idea, or want to share how you’re using SparkER, feel free to reach out at [sparkerfeedback@icloud.com](mailto:sparkerfeedback@icloud.com) or open an issue on GitHub.
+- **Support the Project:** If SparkER has been helpful to you and you’d like to support its maintenance, you can [buy me a coffee on Ko-fi](https://ko-fi.com/cd_002fa7).
