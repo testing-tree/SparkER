@@ -23,7 +23,7 @@ The tool is officially named **SparkER**, a nod to Entity-Relationship modelling
 SparkER is free, open-source, and built to help students and practitioners model ER diagrams cleanly in Barker’s Notation.
 
 - **Feedback & Suggestions:** If you run into a bug, have a feature idea, or want to share how you’re using SparkER, feel free to reach out at [sparkerfeedback@icloud.com](mailto:sparkerfeedback@icloud.com) or open an issue on GitHub.
-- **Support the Project:** If SparkER has been helpful to you and you’d like to support its maintenance, you can [buy me a coffee on Ko-fi](https://ko-fi.com/cd_002fa7).
+- **Support the Project:** If SparkER has been helpful to you and you’d like to support its maintenance, you can [buy me a coffee on Ko-fi](https://ko-fi.com/cd_002fa7). Thank you so much for your support!
 
 ---
 
