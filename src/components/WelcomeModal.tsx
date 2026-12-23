@@ -26,9 +26,9 @@ export default function WelcomeModal({ onClose }: { onClose: () => void }) {
           {/* ── About ── */}
           <div className="space-y-2 text-gray-600">
             <p>SparkER was created by CD at the Ivey Business School.</p>
-            <p>Hover over any control for a brief explanation. Press the <b>?</b> button (bottom-left) for all tips. Full docs on{' '}
+            <p>Hover over any control for a brief explanation. Press the <b>?</b> button (bottom-left) for all tips. Full guide, feedback &amp; support on{' '}
               <a href="https://github.com/testing-tree/SparkER#readme" target="_blank" rel="noopener noreferrer"
-                className="underline hover:text-gray-600">GitHub</a>.
+                className="font-semibold text-blue-700 underline hover:text-blue-800">GitHub ↗</a>.
             </p>
           </div>
 
@@ -52,7 +52,15 @@ export default function WelcomeModal({ onClose }: { onClose: () => void }) {
         </div>
 
         {/* Footer */}
-        <div className="flex items-center justify-end px-5 py-3 border-t border-gray-200">
+        <div className="flex items-center justify-between px-5 py-3 border-t border-gray-200">
+          <a
+            href="https://github.com/testing-tree/SparkER#readme"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-3 py-1.5 text-xs font-medium text-blue-700 bg-white border border-blue-200 rounded hover:bg-blue-50"
+          >
+            User Guide &amp; GitHub ↗
+          </a>
           <button onClick={dismiss}
             className="px-4 py-1.5 text-xs font-medium bg-blue-500 text-white rounded hover:bg-blue-600 cursor-pointer">
             Get started

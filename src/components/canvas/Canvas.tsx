@@ -447,9 +447,16 @@ export default function Canvas() {
               <button onClick={() => setShowHelp(false)} className="text-gray-400 hover:text-gray-600 text-xl leading-none cursor-pointer">&times;</button>
             </div>
             <div className="text-xs text-gray-600 space-y-3 leading-relaxed">
-              <p className="text-[13px] font-semibold text-blue-700">
-                Hover over any control for a brief explanation.
-              </p>
+              <div className="space-y-1">
+                <p className="text-[13px] font-semibold text-blue-700">
+                  Hover over any control for a brief explanation.
+                </p>
+                <p className="text-[13px] font-semibold text-blue-700">
+                  For full documentation, feedback &amp; support, see the{' '}
+                  <a href="https://github.com/testing-tree/SparkER#readme" target="_blank" rel="noopener noreferrer"
+                    className="underline hover:text-blue-800">README on GitHub ↗</a>.
+                </p>
+              </div>
               <div>
                 <p className="font-semibold text-gray-800 mb-1">Entities</p>
                 <p>Click <b>Add Entity</b> (top-left toolbar) or the canvas to create. <b>Double-click</b> the name to rename. <b>Select</b> an entity to reveal <b>up/down arrows</b> (left) to reorder attributes, and <b>data type tags</b> (right) — click a tag to cycle through INT, VARCHAR(255), DATE, etc.</p>
@@ -479,12 +486,6 @@ export default function Canvas() {
                 <p>Top-right toolbar: <b>Save JSON</b> to preserve your work, <b>Load JSON</b> to restore, <b>Export PNG/SVG</b> for images, and <b>Export SQL</b> for DDL statements.</p>
               </div>
             </div>
-            <hr className="my-3 border-gray-200" />
-            <p className="text-xs text-gray-400">
-              For complete documentation, see the{' '}
-              <a href="https://github.com/testing-tree/SparkER#readme" target="_blank" rel="noopener noreferrer"
-                className="underline hover:text-gray-600">README on GitHub</a>.
-            </p>
           </div>
         </div>
       )}
